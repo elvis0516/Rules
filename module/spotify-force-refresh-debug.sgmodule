@@ -1,0 +1,9 @@
+#!name=Spotify 强制刷新-调试
+#!desc=临时调试：删 nebula 与 remote-config 的缓存校验头，逼服务端回 200 正文以便抓包读结构。读完即删。
+# 仅用于调试，不含解锁脚本
+
+[Header Rewrite]
+http-request ^https:\/\/gae2-spclient\.spotify\.com(:443)?\/nebula\/v1\/configuration\/attributes header-del if-none-match
+http-request ^https:\/\/gae2-spclient\.spotify\.com(:443)?\/nebula\/v1\/configuration\/attributes header-del if-modified-since
+http-request ^https:\/\/gae2-spclient\.spotify\.com(:443)?\/remote-config-resolver\/v3\/configuration header-del if-none-match
+http-request ^https:\/\/gae2-spclient\.spotify\.com(:443)?\/remote-config-resolver\/v3\/configuration header-del if-modified-since
