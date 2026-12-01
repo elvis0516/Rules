@@ -232,15 +232,15 @@ https://raw.githubusercontent.com/001ProMax/Surge/main/Loon/Spotify.plugin, img-
 [Script]
 # 直接写进主配置，Loon 3.5.1+ 新语法，来源是用户自用 Surge 模块 qx-rewrites.sgmodule，脚本本体未改，脚本路径直指原作者仓库。
 # 注意：响应脚本按配置顺序首条完全匹配者胜出，彩云各条 pattern 互不重叠，趋势修复是 request 段，与 response 段不抢位置。
-response if ${url} ~= /^https:\/\/wrapper\.cyapi\.cn\/v1\/activity\?app_name=weather/i then script("https://raw.githubusercontent.com/wf021325/qx/master/js/caiyun.js") with tag="彩云赏叶赏花", requires_body=true
-response if ${url} ~= /^https:\/\/biz\.cyapi\.cn\/v2\/user/i then script("https://raw.githubusercontent.com/wf021325/qx/master/js/caiyun.js") with tag="彩云旧版VIP", requires_body=true
-request if ${url} ~= /^https:\/\/wrapper\.cyapi\.cn\/v1\/(satellite|nafp\/origin_images)/i then script("https://raw.githubusercontent.com/wf021325/qx/master/js/caiyun.js") with tag="彩云卫星云图"
-response if ${url} ~= /^https?:\/\/biz\.cyapi\.cn\/api\/v1\/user_detail$/i then script("https://raw.githubusercontent.com/wf021325/qx/master/js/caiyun.js") with tag="彩云显示VIP", requires_body=true
-request if ${url} ~= /^https:\/\/starplucker\.cyapi\.cn\/v3\//i then script("https://raw.githubusercontent.com/wf021325/qx/master/js/caiyun.js") with tag="彩云趋势修复", requires_body=true
-response if ${url} ~= /^https:\/\/starplucker\.cyapi\.cn\/v3\/operation\/banners\?user_type=/i then script("https://raw.githubusercontent.com/wf021325/qx/master/js/caiyun.js") with tag="彩云发现轮播", requires_body=true
-response if ${url} ~= /^https:\/\/starplucker\.cyapi\.cn\/v3\/operation\/features\?user_type=/i then script("https://raw.githubusercontent.com/wf021325/qx/master/js/caiyun.js") with tag="彩云发现宫格", requires_body=true
-response if ${url} ~= /^https:\/\/starplucker\.cyapi\.cn\/v3\/campaigns$/i then script("https://raw.githubusercontent.com/wf021325/qx/master/js/caiyun.js") with tag="彩云官方活动", requires_body=true
-response if ${url} ~= /^https:\/\/starplucker\.cyapi\.cn\/v3\/operation\/feeds/i then script("https://raw.githubusercontent.com/wf021325/qx/master/js/caiyun.js") with tag="彩云瀑布流", requires_body=true
+response if ${url} ~= /^https:\/\/wrapper\.cyapi\.cn\/v1\/activity\?app_name=weather/i then script("https://raw.githubusercontent.com/wf021325/qx/main/js/caiyun.js") with tag="彩云赏叶赏花", requires_body=true
+response if ${url} ~= /^https:\/\/biz\.cyapi\.cn\/v2\/user/i then script("https://raw.githubusercontent.com/wf021325/qx/main/js/caiyun.js") with tag="彩云旧版VIP", requires_body=true
+request if ${url} ~= /^https:\/\/wrapper\.cyapi\.cn\/v1\/(satellite|nafp\/origin_images)/i then script("https://raw.githubusercontent.com/wf021325/qx/main/js/caiyun.js") with tag="彩云卫星云图"
+response if ${url} ~= /^https?:\/\/biz\.cyapi\.cn\/api\/v1\/user_detail$/i then script("https://raw.githubusercontent.com/wf021325/qx/main/js/caiyun.js") with tag="彩云显示VIP", requires_body=true
+request if ${url} ~= /^https:\/\/starplucker\.cyapi\.cn\/v3\//i then script("https://raw.githubusercontent.com/wf021325/qx/main/js/caiyun.js") with tag="彩云趋势修复", requires_body=true
+response if ${url} ~= /^https:\/\/starplucker\.cyapi\.cn\/v3\/operation\/banners\?user_type=/i then script("https://raw.githubusercontent.com/wf021325/qx/main/js/caiyun.js") with tag="彩云发现轮播", requires_body=true
+response if ${url} ~= /^https:\/\/starplucker\.cyapi\.cn\/v3\/operation\/features\?user_type=/i then script("https://raw.githubusercontent.com/wf021325/qx/main/js/caiyun.js") with tag="彩云发现宫格", requires_body=true
+response if ${url} ~= /^https:\/\/starplucker\.cyapi\.cn\/v3\/campaigns$/i then script("https://raw.githubusercontent.com/wf021325/qx/main/js/caiyun.js") with tag="彩云官方活动", requires_body=true
+response if ${url} ~= /^https:\/\/starplucker\.cyapi\.cn\/v3\/operation\/feeds/i then script("https://raw.githubusercontent.com/wf021325/qx/main/js/caiyun.js") with tag="彩云瀑布流", requires_body=true
 response if ${url} ~= /^https:\/\/api\.tipsoon\.com\/api\/v1\/user\/info/i then script("https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/JX.js") with tag="简讯VIP", requires_body=true
 response if ${url} ~= /https:\/\/(api|api-cs)\.intsig\.net\/purchase\/cs\/query_property\?/i then script("https://raw.githubusercontent.com/NobyDa/Script/master/Surge/JS/CamScanner.js") with tag="扫描全能王", requires_body=true
 
