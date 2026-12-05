@@ -12,7 +12,7 @@
 const GRAB_URL = 'https://act.10010.com/SigninApp/convert/prizeConvert';
 const CHECK_URL = 'https://act.10010.com/SigninApp/convert/prizeConvertResult';
 const LIST_URL = 'https://act.10010.com/SigninApp/new_convert/prizeList';
-const AMOUNTS = ['50', '10', '2'];
+const AMOUNTS = ['10'];
 const MAX_ROUNDS = 5;
 const RETRY_DELAY_MS = 300;
 const DEADLINE_MS = 55000;
