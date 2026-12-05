@@ -129,6 +129,9 @@ async function tryGrab(cookie, cand, deadline) {
 }
 
 async function main() {
+  // 活动仅 2026-12-05 一天：不是今天就静默退出，避免之后每天 10 点空跑弹通知
+  const today = new Date();
+  if (today.getFullYear() !== 2026 || today.getMonth() !== 11 || today.getDate() !== 5) { $done(); return; }
   const startedAt = Date.now();
   const deadline = startedAt + DEADLINE_MS;
   const cookie = readCookie();
